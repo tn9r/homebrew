@@ -5,7 +5,7 @@ cask "medify" do
   sha256 :no_check
 
   url "https://github.com/tn9r/medify/releases/download/v#{version}/Medify-#{version}.zip",
-      using: CustomGitHubPrivateRepositoryReleaseDownloadStrategy
+      using: Tn9rPrivateGitHubReleaseDownloadStrategy
   name "Medify"
   desc "Personal media center & podcast library for macOS"
   homepage "https://github.com/tn9r/medify"

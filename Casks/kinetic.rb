@@ -5,7 +5,7 @@ cask "kinetic" do
   sha256 :no_check
 
   url "https://github.com/narrino/kinetic/releases/download/v#{version}/Kinetic-#{version}.zip",
-      using: CustomGitHubPrivateRepositoryReleaseDownloadStrategy
+      using: Tn9rPrivateGitHubReleaseDownloadStrategy
   name "Kinetic"
   desc "Pure Swift motion graphics studio for macOS"
   homepage "https://github.com/narrino/kinetic"

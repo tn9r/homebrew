@@ -5,7 +5,7 @@ cask "tacit" do
   sha256 :no_check
 
   url "https://github.com/freetis/Tacit/releases/download/v#{version}/Tacit-#{version}.zip",
-      using: CustomGitHubPrivateRepositoryReleaseDownloadStrategy
+      using: Tn9rPrivateGitHubReleaseDownloadStrategy
   name "Tacit"
   desc "A quiet layer underneath your typing on macOS"
   homepage "https://github.com/freetis/Tacit"

@@ -1,6 +1,6 @@
 require "download_strategy"
 
-class CustomGitHubPrivateRepositoryDownloadStrategy < CurlDownloadStrategy
+class Tn9rPrivateGitHubAssetDownloadStrategy < CurlDownloadStrategy
   require "utils/formatter"
   require "utils/github"
 
@@ -62,7 +62,7 @@ class CustomGitHubPrivateRepositoryDownloadStrategy < CurlDownloadStrategy
   end
 end
 
-class CustomGitHubPrivateRepositoryReleaseDownloadStrategy < CustomGitHubPrivateRepositoryDownloadStrategy
+class Tn9rPrivateGitHubReleaseDownloadStrategy < Tn9rPrivateGitHubAssetDownloadStrategy
   require "net/http"
 
   def initialize(url, name, version, **meta)
