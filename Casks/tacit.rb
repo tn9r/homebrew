@@ -4,11 +4,11 @@ cask "tacit" do
   version "0.16.0"
   sha256 :no_check
 
-  url "https://github.com/freetis/Tacit/releases/download/v#{version}/Tacit-#{version}.zip",
+  url "https://github.com/narrino/Tacit/releases/download/v#{version}/Tacit-#{version}.zip",
       using: Tn9rPrivateGitHubReleaseDownloadStrategy
   name "Tacit"
   desc "A quiet layer underneath your typing on macOS"
-  homepage "https://github.com/freetis/Tacit"
+  homepage "https://github.com/narrino/Tacit"
 
   depends_on macos: :sonoma
 

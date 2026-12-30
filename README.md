@@ -7,7 +7,7 @@ Personal Homebrew Tap for macOS applications across personal and organization wo
 | App | Description | Source Repository |
 | :--- | :--- | :--- |
 | **medify** | Personal media center & podcast library | `tn9r/medify` |
-| **tacit** | A quiet layer underneath your typing on macOS (with CLI) | `freetis/Tacit` |
+| **tacit** | A quiet layer underneath your typing on macOS (with CLI) | `narrino/Tacit` |
 | **kinetic** | Pure Swift motion graphics studio for macOS (with CLI) | `narrino/kinetic` |
 
 ## Installation & Setup
